@@ -1,0 +1,30 @@
+# Arquivos compilados
+*.dcu
+*.exe
+*.dll
+*.bpl
+*.dcp
+*.map
+*.stat
+*.tds
+*.res
+
+# Arquivos locais do IDE
+*.local
+*.identcache
+*.projdata
+*.groupproj.local
+*.dsk
+
+# Histórico do Delphi
+__history/
+
+# Pastas de build
+Win32/
+Win64/
+Debug/
+Release/
+
+# Bibliotecas externas (DLLs de banco)
+lib/
+
